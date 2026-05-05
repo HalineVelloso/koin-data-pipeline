@@ -1,0 +1,17 @@
+ 
+# Dados
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Ambiente
+.env
+venv/
